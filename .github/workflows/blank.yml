@@ -1,0 +1,37 @@
+<div class="advance-new-year-banner" style="
+    background-color: #007bff; 
+    color: white; 
+    text-align: center; 
+    padding: 20px; 
+    font-family: Arial, sans-serif; 
+    border-radius: 8px; 
+    margin: 20px auto; 
+    max-width: 90%;
+">
+    <h2 style="font-size: 28px; margin: 0 0 10px 0;">🎉 एडवांस में नव वर्ष 2026 की शुभकामनाएं! 🥳</h2>
+    <p style="font-size: 18px; margin: 0;">
+        नया साल आपके लिए **अपार सफलता** और **ढेर सारी खुशियाँ** लेकर आए!
+    </p>
+    <a href="#your-offer-link" style="
+        display: inline-block; 
+        background-color: #ffc107; 
+        color: #333; 
+        padding: 10px 20px; 
+        margin-top: 15px; 
+        text-decoration: none; 
+        border-radius: 5px; 
+        font-weight: bold;
+    ">
+        2026 के विशेष ऑफर देखें
+    </a>
+</div>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'a6efc4cb572e3e8a83a02710d3429d54',
+		'format' : 'iframe',
+		'height' : 250,
+		'width' : 300,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//madmanbiological.com/a6efc4cb572e3e8a83a02710d3429d54/invoke.js"></script>
